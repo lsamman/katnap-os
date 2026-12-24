@@ -1,21 +1,113 @@
-# KatNap downloads
+<div align="center">
 
-KatNap is a Linux distro about space and cats, based on Arch Linux and KDE Plasma. See what it looks like at **https://lsamman.github.io/katnap/**
+<img src="images/icon.svg" width="112" alt="A Kat asleep on a crescent moon">
+
+# KatNap
+
+**A free Linux system about space and cats.**<br>
+A desktop for your PC, a console for your TV, and a Kat that lives in both.
+
+[**Download**](https://github.com/lsamman/katnap-os/releases/latest) · [Website](https://lsamman.github.io/katnap/) · [Make your Kat](https://lsamman.github.io/katnap/#your-kat) · [What’s new](https://lsamman.github.io/katnap/#notes)
+
+<a href="https://lsamman.github.io/katnap/#trailer"><img src="images/trailer.webp" width="860" alt="Watch the trailer: Saturn and its moons, with the KatNap name below"></a>
+
+*Watch the trailer. It takes a minute.*
+
+</div>
+
+> [!NOTE]
+> This is an early version. So far it has only run in virtual machines, never on a real PC.
+
+## A desktop among the stars
+
+<img src="images/desktop.webp" alt="The desktop with a file window, half in dark mode and half in light mode">
+
+- **Liquid glass** on windows, menus, the dock and the top bar. It bends what's behind it, stretches when you pull it and lights up when you press it.
+- **Light mode is cosmic latte**, the average colour of the universe. Dark mode comes in five coats, from Night Prowl to Supernova.
+- **Weather** for the place you choose, on the desktop or in the top bar. Your Kat tells you when to take an umbrella.
+- **Quick look, window layouts, a nap timer and phone link**, and Windows programs with a double click
+- **Larger text, high contrast, colour filters and a screen reader**, from the first screen on
+
+| | |
+|---|---|
+| <img src="images/glass.webp" alt="A see-through file window in front of Earth"> | <img src="images/colours.webp" alt="Settings in two of the five dark coats, Andromeda and Supernova"> |
+| Glass that bends the Earth behind it | Two of the five coats |
+| <img src="images/weather.webp" alt="A weather card on the desktop"> | <img src="images/terminal.webp" alt="The terminal showing Saturn with cat ears"> |
+| Weather, if you want it | Saturn has ears. Type `fastfetch` to meet it. |
+
+## Pick up a controller, and it's a console
+
+<img src="images/home.webp" alt="The console's Home screen: games circle the Earth, with Kats lying along its edge">
+
+- **Your games circle a planet**, and your friends' Kats lie on it while they play
+- **Your whole Steam and Epic library** shows up by itself, with a Download button on games you don't have yet
+- **Every game has its own page**, with your hours, the friends who play it, and its own frame limit, power, brightness and controller layout
+- **Make it yours**: borders, corners, sizes, highlight colours, and a job for every button and key
+- **A menu over your running game** has volume, brightness, music, friends and a social page that can keep playing in the background
+- Works with Xbox, PlayStation and Nintendo layouts, touch, or a keyboard
+
+| | |
+|---|---|
+| <img src="images/page.webp" alt="A game's own page, with hours played and friends"> | <img src="images/library.webp" alt="The Library, with covers in rows"> |
+| A page for every game | The Library |
+| <img src="images/looks.webp" alt="Settings for how games look"> | <img src="images/setup.webp" alt="The first screen of setup: install KatNap, or try it first"> |
+| How games look is up to you | Setup, all by controller if you like |
+
+## Everyone gets a Kat
+
+<img src="images/maker.webp" alt="The Kat maker, with a wizard hat chosen">
+
+- **47 things to change**, plus expressions, poses and backgrounds for a profile picture
+- **Share it** by QR code, photo, file or link. Friends on Steam can find it through your profile.
+- **Your friends' Kats move in** and nap on your Home screen
+- No KatNap yet? [Make one in your browser](https://lsamman.github.io/katnap/#your-kat).
+
+## And the rest is space
+
+<img src="images/saturn.webp" alt="Saturn and its moons, shown while you're away">
+
+- **32 worlds** to put your Home screen on, wearing NASA's own maps
+- **Planets and their moons** drift by when you leave the PC alone
+
+<img src="images/worlds.webp" alt="The Home screen on Mars and on Neptune">
 
 ## Get it
 
-Download the newest `.iso` from [Releases](https://github.com/lsamman/katnap-os/releases/latest) and write it to a USB stick, with [Rufus](https://rufus.ie) (choose "DD image" if it asks) or [balenaEtcher](https://etcher.balena.io). That erases the stick.
+1. Download the newest `.iso` from [Releases](https://github.com/lsamman/katnap-os/releases/latest).
+2. Write it to a USB stick of 4 GB or more, with [Rufus](https://rufus.ie) (choose "DD image" if it asks) or [balenaEtcher](https://etcher.balena.io). That erases the stick.
+3. Restart, and choose the stick in your PC's start-up menu.
 
-You need a 64-bit PC with UEFI and Secure Boot turned off. You can try KatNap from the stick without changing the PC, and install it from there.
+You need a 64-bit PC with UEFI and Secure Boot turned off. Trying KatNap from the stick changes nothing on the PC. **Installing it erases the whole disk you choose**, so copy anything you want to keep somewhere else first.
 
-This is an early version. So far it has only run in virtual machines, never on a real PC. Installing erases the whole disk you choose, so copy anything you want to keep somewhere else first.
+Steam, Epic Games and NVIDIA's own driver aren't on the stick. KatNap downloads them when you first need them.
 
 ## Updates
 
-Installed systems update themselves under Settings, Updates. KatNap's own parts come from the [packages](https://github.com/lsamman/katnap-os/releases/tag/packages) release here, and everything else comes from Arch Linux.
+Installed systems update themselves under Settings, Updates, and make a restore point first. KatNap's own parts come from the [packages](https://github.com/lsamman/katnap-os/releases/tag/packages) release here, and everything else comes from Arch Linux. KatNap's own packages aren't signed yet.
 
 ## Source
 
 Each release has its source code next to the ISO, under the GPL (version 3 or later) unless a file says otherwise. The rest of the ISO is unchanged Arch Linux packages, with their sources at https://gitlab.archlinux.org/archlinux/packaging and older versions at https://archive.archlinux.org.
 
-KatNap isn't connected with Arch Linux, KDE, NASA, Valve, Epic Games or NVIDIA.
+## Credits
+
+KatNap is built on [Arch Linux](https://archlinux.org) and [KDE Plasma](https://kde.org/plasma-desktop/). Its worlds are NASA's maps, [credited here](https://lsamman.github.io/katnap/worlds.txt). Weather data by [Open-Meteo.com](https://open-meteo.com), under CC BY 4.0. Text is set in Inter and Unbounded, both under the Open Font License.
+
+The games in the trailer and the pictures are free to play, and their artwork is shared under open licences. It's cropped to fit. KatNap doesn't come with these games.
+
+| Game | Artwork by | Licence |
+|---|---|---|
+| [The Battle for Wesnoth](https://www.wesnoth.org) | The Battle for Wesnoth Project | GPL 2 or later, CC BY-SA 4.0 |
+| [0 A.D.](https://play0ad.com) | Wildfire Games | CC BY-SA 3.0 |
+| [Thrive](https://revolutionarygamesstudio.com) | Revolutionary Games Studio | CC BY-SA 3.0 |
+| [Veloren](https://veloren.net) | The Veloren contributors | GPL 3 |
+| [Mindustry](https://mindustrygame.github.io) | Anuken | GPL 3 |
+| [SuperTuxKart](https://supertuxkart.net) | LCP and QwertyChouskie, logo by rastapax | CC BY-SA 4.0, logo CC BY-SA 3.0 |
+| [Space Station 14](https://spacestation14.com) | “terminalstation” by aserovich | CC BY-SA 3.0 |
+| [SuperTux](https://www.supertux.org) | The SuperTux team | GPL, CC BY-SA |
+| [Hedgewars](https://www.hedgewars.org) | The Hedgewars Project | GPL 2 |
+| [Freedoom](https://freedoom.github.io) | The Freedoom contributors | BSD |
+
+The trailer, its music and the pictures here are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), apart from the games' own artwork, which keeps the licences above. The friends in them are made up.
+
+KatNap isn't connected with Arch Linux, KDE, NASA, Valve, Epic Games, NVIDIA or any of these games.
