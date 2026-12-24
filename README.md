@@ -60,7 +60,10 @@ A desktop for your PC, a console for your TV, and a Kat that lives in both.
 - **47 things to change**, plus expressions, poses and backgrounds for a profile picture
 - **Share it** by QR code, photo, file or link. Friends on Steam can find it through your profile.
 - **Your friends' Kats move in** and nap on your Home screen
+- **Meet others with Flybys**: when two KatNap devices come near each other, their Kats swap over Bluetooth and move into each other's Litter. It's off until you turn it on, sends nothing about you, and is brand new: so far it has only been tested with simulated Bluetooth.
 - No KatNap yet? [Make one in your browser](https://lsamman.github.io/katnap/#your-kat).
+
+<img src="images/litter.webp" alt="Litter: Kats you have just met wave from the edge of a moon, next to your own">
 
 ## And the rest is space
 
