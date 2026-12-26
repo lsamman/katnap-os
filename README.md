@@ -16,7 +16,7 @@ A desktop for your PC, a console for your TV, and a Kat that lives in both.
 </div>
 
 > [!NOTE]
-> This is an early version. So far it has only run in virtual machines, never on a real PC.
+> This is an early version. Most testing happens in virtual machines, and it has run on very few real PCs so far.
 
 ## A desktop among the stars
 
@@ -24,7 +24,9 @@ A desktop for your PC, a console for your TV, and a Kat that lives in both.
 
 - **Liquid glass** on windows, menus, the dock and the top bar. It bends what's behind it, stretches when you pull it and lights up when you press it.
 - **Light mode is cosmic latte**, the average colour of the universe. Dark mode comes in five coats, from Night Prowl to Supernova.
-- **Weather** for the place you choose, on the desktop or in the top bar. Your Kat tells you when to take an umbrella.
+- **Two desktops**: KatNap, with a dock, a menu bar and your Kat, or Simple, with one slim bar and nothing that moves by itself. Pick one in setup and switch whenever you like.
+- **Weather** for the place you choose, on the desktop or in the bar. Your Kat tells you when to take an umbrella.
+- **Batteries** of headphones, controllers and mice, next to the clock
 - **Quick look, window layouts, a nap timer and phone link**, and Windows programs with a double click
 - **Larger text, high contrast, colour filters and a screen reader**, from the first screen on
 
@@ -39,12 +41,14 @@ A desktop for your PC, a console for your TV, and a Kat that lives in both.
 
 <img src="images/home.webp" alt="The console's Home screen: games circle the Earth, with Kats lying along its edge">
 
+- **A screen of its own**, built on Valve's gamescope. Launchers, sign-ins and small windows open inside it, and your controller can click, scroll and type in all of them.
 - **Your games circle a planet**, and your friends' Kats lie on it while they play
 - **Your whole Steam and Epic library** shows up by itself, with a Download button on games you don't have yet
 - **Every game has its own page**, with your hours, the friends who play it, and its own frame limit, power, brightness and controller layout
 - **Make it yours**: borders, corners, sizes, highlight colours, and a job for every button and key
 - **A menu over your running game** has volume, brightness, music, friends and a social page that can keep playing in the background
-- Works with Xbox, PlayStation and Nintendo layouts, touch, or a keyboard
+- **Your Spotify playlists**, liked songs and albums open right in the music panel. That needs Premium and a Client ID from Spotify's site.
+- Works with Xbox, PlayStation, Nintendo and Steam controllers, touch, or a keyboard. Steam Controllers have only been tested in simulation.
 
 | | |
 |---|---|
@@ -94,7 +98,7 @@ Each release has its source code next to the ISO, under the GPL (version 3 or la
 
 ## Credits
 
-KatNap is built on [Arch Linux](https://archlinux.org) and [KDE Plasma](https://kde.org/plasma-desktop/). Its worlds are NASA's maps, [credited here](https://lsamman.github.io/katnap/worlds.txt). Weather data by [Open-Meteo.com](https://open-meteo.com), under CC BY 4.0. Text is set in Inter and Unbounded, both under the Open Font License.
+KatNap is built on [Arch Linux](https://archlinux.org) and [KDE Plasma](https://kde.org/plasma-desktop/). The console's screen is a changed copy of Valve's [gamescope](https://github.com/ValveSoftware/gamescope), under the BSD 2-Clause licence. Its worlds are NASA's maps, [credited here](https://lsamman.github.io/katnap/worlds.txt). Weather data by [Open-Meteo.com](https://open-meteo.com), under CC BY 4.0. Text is set in Inter and Unbounded, both under the Open Font License.
 
 The games in the trailer and the pictures are free to play, and their artwork is shared under open licences. It's cropped to fit. KatNap doesn't come with these games.
 
