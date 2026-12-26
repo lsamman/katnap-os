@@ -36,6 +36,8 @@ A desktop for your PC, a console for your TV, and a Kat that lives in both.
 | Glass that bends the Earth behind it | Two of the five coats |
 | <img src="images/weather.webp" alt="A weather card on the desktop"> | <img src="images/terminal.webp" alt="The terminal showing Saturn with cat ears"> |
 | Weather, if you want it | Saturn has ears. Type `fastfetch` to meet it. |
+| <img src="images/simple.webp" alt="The Simple desktop: one slim glass bar, with the app menu open over a file window"> | <img src="images/which.webp" alt="Setup asks which desktop you want, with a picture of each"> |
+| Simple, for a PC that does more than games | Choose your desktop in setup |
 
 ## Pick up a controller, and it's a console
 
@@ -54,6 +56,8 @@ A desktop for your PC, a console for your TV, and a Kat that lives in both.
 |---|---|
 | <img src="images/page.webp" alt="A game's own page, with hours played and friends"> | <img src="images/library.webp" alt="The Library, with covers in rows"> |
 | A page for every game | The Library |
+| <img src="images/menu.webp" alt="KatNap's glass menu over a game: resume, home, pause, close, and the controller as a mouse"> | <img src="images/batteries.webp" alt="The menu on Home, with sound, brightness, power and the batteries of headphones and a controller"> |
+| The menu over your game | Batteries, sound and power, one button away |
 | <img src="images/looks.webp" alt="Settings for how games look"> | <img src="images/setup.webp" alt="The first screen of setup: install KatNap, or try it first"> |
 | How games look is up to you | Setup, all by controller if you like |
 
